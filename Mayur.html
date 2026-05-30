@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        darkBg: '#0f172a', // Slate 900
+                        cardBg: '#1e293b', // Slate 800
+                        accent: '#38bdf8', // Sky 400
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-darkBg text-slate-200 font-sans antialiased selection:bg-accent selection:text-darkBg">
+
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-darkBg/80 border-b border-slate-800">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold tracking-tight text-white hover:text-accent transition">
+                &lt; Mayur Rohit /&gt;
+            </a>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium text-slate-400">
+                <a href="#about" class="hover:text-white transition">About</a>
+                <a href="#skills" class="hover:text-white transition">Skills</a>
+                <a href="#projects" class="hover:text-white transition">Projects</a>
+                <a href="#experience" class="hover:text-white transition">Experience</a>
+                <a href="#contact" class="hover:text-white transition">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-12 space-y-24">
+
+        <section id="about" class="py-12 md:py-20 max-w-3xl">
+            <p class="text-accent font-mono text-sm tracking-wider mb-3">Hi, my name is</p>
+            <h1 class="text-4xl md:text-6xl font-extrabold text-white tracking-tight mb-4">
+                Mayur Rohit.
+            </h1>
+            <h2 class="text-3xl md:text-5xl font-bold text-slate-400 tracking-tight mb-6">
+                I build scalable web applications.
+            </h2>
+            <p class="text-slate-400 text-lg leading-relaxed mb-8">
+                I am a frotend software engineer specializing in building clean, maintainable architectures. Currently focusing on optimizing application performance and crafting intuitive user experiences.
+            </p>
+            <a href="#projects" class="inline-block border border-accent text-accent px-6 py-3 rounded font-medium hover:bg-accent/10 transition duration-300">
+                Check out my work
+            </a>
+        </section>
+
+        <section id="skills" class="scroll-mt-24">
+            <h3 class="text-2xl font-bold text-white mb-6 flex items-center">
+                <span class="text-accent font-mono text-lg mr-2">01.</span> Tech Stack
+            </h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-cardBg p-5 rounded-lg border border-slate-800">
+                    <h4 class="text-white font-semibold mb-3">Languages</h4>
+                    <p class="text-slate-400 text-sm space-y-1">TypeScript, JavaScript, Python, SQL</p>
+                </div>
+                <div class="bg-cardBg p-5 rounded-lg border border-slate-800">
+                    <h4 class="text-white font-semibold mb-3">Frontend</h4>
+                    <p class="text-slate-400 text-sm">React.js, Next.js, Tailwind CSS</p>
+                </div>
+                <div class="bg-cardBg p-5 rounded-lg border border-slate-800">
+                    <h4 class="text-white font-semibold mb-3">Backend & DBs</h4>
+                    <p class="text-slate-400 text-sm">Node.js, Express, PostgreSQL, Redis</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="scroll-mt-24">
+            <h3 class="text-2xl font-bold text-white mb-8 flex items-center">
+                <span class="text-accent font-mono text-lg mr-2">02.</span> Featured Projects
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-cardBg border border-slate-800 rounded-xl p-6 hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="text-2xl">📁</span>
+                            <div class="flex space-x-3 text-slate-400">
+                                <a href="#" class="hover:text-accent transition">GitHub</a>
+                                <a href="#" class="hover:text-accent transition">Demo</a>
+                            </div>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-2 hover:text-accent transition cursor-pointer">Real-Time Analytics Dashboard</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                            A high-frequency metrics console handling 10k+ concurrent WebSocket connections. Reduced database query latency by 45% using Redis caching layers.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 text-xs font-mono text-slate-400">
+                        <span>Next.js</span> <span>TypeScript</span> <span>Socket.io</span> <span>Redis</span>
+                    </div>
+                </div>
+
+                <div class="bg-cardBg border border-slate-800 rounded-xl p-6 hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="text-2xl">📁</span>
+                            <div class="flex space-x-3 text-slate-400">
+                                <a href="#" class="hover:text-accent transition">GitHub</a>
+                                <a href="#" class="hover:text-accent transition">Demo</a>
+                            </div>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mb-2 hover:text-accent transition cursor-pointer">E-Commerce Microservices API</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                            A containerized serverless API engine built to withstand volatile flash-sale traffic spikes. Achieved zero downtime over simulated stress events.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 text-xs font-mono text-slate-400">
+                        <span>FastAPI</span> <span>Docker</span> <span>AWS Lambda</span> <span>MongoDB</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="scroll-mt-24 max-w-3xl">
+            <h3 class="text-2xl font-bold text-white mb-8 flex items-center">
+                <span class="text-accent font-mono text-lg mr-2">03.</span> Where I've Worked
+            </h3>
+            <div class="space-y-8 relative before:absolute before:inset-0 before:left-3.5 before:bg-slate-800 before:w-0.5">
+                <div class="relative pl-10">
+                    <div class="absolute left-2 top-1.5 w-3.5 h-3.5 bg-accent rounded-full border-4 border-darkBg"></div>
+                    <h4 class="text-lg font-bold text-white">online quiz site <span class="text-accent">@collage</span></h4>
+                    <p class="text-xs font-mono text-slate-500 mb-3">2024</p>
+                    <ul class="list-disc list-inside text-sm text-slate-400 space-y-2 marker:text-accent">
+                        <li>Scaled transactional infrastructure to handle increased application throughput.</li>
+                        <li>Refactored critical front-end state management modules, slashing visual layout shifts.</li>
+                    </ul>
+                </div>
+                <div class="relative pl-10">
+                    <div class="absolute left-2 top-1.5 w-3.5 h-3.5 bg-slate-700 rounded-full border-4 border-darkBg"></div>
+                    <h4 class="text-lg font-bold text-slate-300">Junior Developer <span class="text-slate-500">@ Startup Labs</span></h4>
+                    <p class="text-xs font-mono text-slate-500 mb-3">2022 — 2024</p>
+                    <ul class="list-disc list-inside text-sm text-slate-400 space-y-2 marker:text-slate-600">
+                        <li>Built and unit-tested core product components, raising global test coverage to 85%.</li>
+                        <li>Maintained cross-functional technical pipelines under agile sprints.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="scroll-mt-24 text-center max-w-md mx-auto py-12">
+            <h3 class="text-accent font-mono text-sm tracking-wider mb-2">04. What's Next?</h3>
+            <h2 class="text-3xl font-bold text-white mb-4">Get In Touch</h2>
+            <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                My inbox is always open. Whether you have a question, want to discuss a project, or just want to chat system architecture—hit me up!
+            </p>
+            <a href="mailto:your.email@example.com" class="inline-block border border-accent text-accent px-5 py-2.5 rounded font-mono text-sm hover:bg-accent/10 transition duration-300">
+                Say Hello
+            </a>
+        </section>
+
+    </main>
+
+    <footer class="border-t border-slate-800 text-center py-6 text-xs font-mono text-slate-500">
+        <p>Designed & Built by Your Name &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
